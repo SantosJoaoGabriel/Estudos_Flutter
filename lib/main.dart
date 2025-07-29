@@ -1,60 +1,51 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  tipoDeDados();
-  estruturasDeControle();
-  print(helloWorld('Joao'));
-  print(ehPar(4));
+  tiposDeDados();
+  estruturasDeControle(20);
+  print(apresentarAluno("Joao Gabriel", 20, true));
   listasEMapas();
-
-
-
   runApp(const MyApp());
 }
 
-void tipoDeDados() {
-  int idade = 25;
-  double altura = 1.80;
-  String nome = "Joao";
-  bool ativo = true;
+void tiposDeDados(){
+  String nome = "Joao Gabriel";
+  int idade = 20;
+  double altura = 1.76;
+  bool estudoFlutter = true;
 
-  print('--- Tipo de Dados ---');
-  print('idade: $idade');
-  print('Altura: $altura');
+  print('--- Tipos de Dados ---');
   print('Nome: $nome');
-  print('Ativo $ativo');
+  print('Idade: $idade');
+  print('Altura: $altura');
+  print('Estudo Flutter: $estudoFlutter');
 }
 
-void estruturasDeControle() {
-  int idade = 17;
+void estruturasDeControle(int idade){
 
-  print('--- Estrutura De Controle ---');
-  if(idade >= 18) {
-    print("Maior de Idade");
+  print('--- Estruturas de Controle');
+  if(idade >= 18){
+    print('Maior de Idade');
   } else {
-    print("Menor de Idade");
+    print('Menor de Idade');
   }
 }
 
-String helloWorld(String nome) {
-  return 'Olá, $nome!';
+String apresentarAluno(String nome, int idade, bool estudoFlutter){
+  return 'Olá, meu nome é $nome, tenho $idade anos e estou aprendendo Flutter: $estudoFlutter';
 }
 
-bool ehPar(int numero) {
-  return numero % 2 == 0;
-}
-
-void listasEMapas() {
+void listasEMapas(){
   print('--- Listas e Mapas ---');
 
-  List<int> numeros = [1, 2, 3];
-  numeros.forEach((numero) => print("Numero é: $numero"));
+  List<String> linguagens = ["Python", "C", "Java"];
+  linguagens.forEach((linguagens) => print("Linguagens favoritas: $linguagens"));
 
-  Map<String, String> capital = {"Brasil": "Brasilia", "França": "Paris"};
+  Map<String, int> materias = {"LPOO": 75, "ENG SOFT": 80, "ES": 50};
 
-  capital.forEach((pais, cidade) {
-    print('A capital de $pais é $cidade');
-});
+  materias.forEach((materia, horas){
+    print('Materias cursadas: $materia com $horas horas');
+  });
 }
 
 class MyApp extends StatelessWidget {
