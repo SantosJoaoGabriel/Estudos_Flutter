@@ -1,3 +1,4 @@
+import 'package:aula01/app_routes.dart';
 import 'package:flutter/material.dart';
 
 class CustomButton extends StatelessWidget {
@@ -7,11 +8,11 @@ class CustomButton extends StatelessWidget {
   Widget build(BuildContext context) {
     return FloatingActionButton(
       onPressed: () {
-        print('Parabéns! Você pressionou o botão!');
+        Navigator.pushNamed(context, AppRoutes.detalhes);
       },
+      backgroundColor: const Color.fromARGB(255, 92, 8, 188), 
+      foregroundColor: const Color.fromARGB(255, 0, 0, 0), 
       child: const Icon(Icons.add),
-      backgroundColor: const Color.fromARGB(255, 92, 8, 188), // cor do botão
-      foregroundColor: const Color.fromARGB(255, 0, 0, 0), // cor do ícone
     );
   }
 }

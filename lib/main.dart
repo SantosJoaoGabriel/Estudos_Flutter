@@ -1,5 +1,5 @@
+import 'package:aula01/app_routes.dart';
 import 'package:flutter/material.dart';
-import 'package:aula01/home_page.dart';
 void main() {
   runApp(const MyApp());
 }
@@ -11,10 +11,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Meu primeiro App',
-      home: const HomePage(),
-
-
+      debugShowCheckedModeBanner: false,
+      initialRoute: AppRoutes.home,
+      routes: AppRoutes.routes,
     );
   }
 }
