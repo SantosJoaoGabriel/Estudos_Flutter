@@ -8,7 +8,7 @@ class CustomButton extends StatelessWidget {
   Widget build(BuildContext context) {
     return FloatingActionButton(
       onPressed: () {
-        Navigator.pushNamed(context, AppRoutes.detalhes);
+        Navigator.pushNamed(context, AppRoutes.listagemMaquinas);
       },
       backgroundColor: const Color.fromARGB(255, 92, 8, 188), 
       foregroundColor: const Color.fromARGB(255, 0, 0, 0), 
